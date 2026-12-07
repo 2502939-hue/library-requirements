@@ -10,7 +10,7 @@ The Online Library System is designed to help university students and staff sear
 | Version | Date | Author | Approver | Change |
 |---|---|---|---|---|
 | 0.1 | 07-Dec-2026 | Neha Qamar | — | Initial draft of 13 requirements |
-
+| 1.0 | 07-Dec-2026 | Neha Qamar | Library Director | Baseline approved |
 
 ## 3. Requirements
 
